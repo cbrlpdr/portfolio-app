@@ -3,9 +3,8 @@ import { colors } from '../../utils/colors';
 
 export const styles = StyleSheet.create({
   container: {
-    paddingBlockStart: 15,
+    paddingBlockStart: 5,
     flex: 1,
-    backgroundColor: colors.BG_COLOR,
-    
+    backgroundColor: colors.BG_COLOR,    
     }
 });

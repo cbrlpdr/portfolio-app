@@ -1,18 +1,27 @@
-import React from 'react';
-import { Text, View } from 'react-native';
+import React, { useState } from 'react';
+import { Pressable, Text, View } from 'react-native';
 
 import { styles } from './styles';
 
 interface SkillRowProps{
   title: String,
+  experience: String,
+  description: String,
 }
 
-export function SkillRow({title}: SkillRowProps) {
+export function SkillRow({title, experience, description}: SkillRowProps) {
+  const [isHidden, setIsHidden] = useState(true);
   return (
-    <View style={styles.container}>
+    <Pressable onPress={() => {setIsHidden(!isHidden)}} style={isHidden? styles.container : styles.containerOpen}>
       <Text style={styles.text}>
         {title}
       </Text>
-    </View>
+      <Text style={isHidden? styles.hidden : styles.experience}>
+        {experience}
+      </Text>
+      <Text style={isHidden? styles.hidden : styles.description}>
+        {description}
+      </Text>
+    </Pressable>
   );
 }

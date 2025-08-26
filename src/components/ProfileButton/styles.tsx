@@ -12,6 +12,6 @@ export const styles = StyleSheet.create({
   },
   text: {
     fontSize: 16,
-      fontFamily: 'sans-serif-light'
+    fontFamily: 'sans-serif-light'
   }
 });

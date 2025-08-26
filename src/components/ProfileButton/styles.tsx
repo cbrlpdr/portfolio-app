@@ -1,8 +1,9 @@
 import { StyleSheet } from 'react-native';
+import { colors } from '../../utils/colors';
 
 export const styles = StyleSheet.create({
   pressable: {
-    borderColor: '#85BAFF',
+    borderColor: colors.PRIMARY_COLOR,
     borderWidth: 1,
     width: '60%',
     marginBlock: 5,

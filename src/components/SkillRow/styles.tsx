@@ -1,8 +1,9 @@
 import { StyleSheet } from 'react-native';
+import { colors } from '../../utils/colors';
 
 export const styles = StyleSheet.create({
     container: {
-        borderColor: '#85BAFF',
+        borderColor: colors.PRIMARY_COLOR,
         borderWidth: 1,
         width: '80%',
         marginBlock: 5,
@@ -13,8 +14,8 @@ export const styles = StyleSheet.create({
         paddingHorizontal: 20
     },
     containerOpen: {
-        borderColor: '#85BAFF',
-        backgroundColor: '#e9f3ff',
+        borderColor: colors.PRIMARY_COLOR,
+        backgroundColor: colors.SECONDARY_COLOR,
         borderWidth: 1,
         width: '80%',
         marginBlock: 5,

@@ -35,11 +35,6 @@ export const techSkills = [
     description: 'Created APIs and system integrations in academic and professional projects, leveraging .NET ecosystem for reliability.'
   },
   {
-    title: 'Vue.js',
-    experience: '1 year',
-    description: 'Explored in side projects for building reactive front-end applications and testing UI approaches.'
-  },
-  {
     title: 'CSS (SASS/SCSS)',
     experience: '4 years',
     description: 'Styled web applications at SIDIA and Wipro, improving design consistency and UI/UX quality.'
@@ -55,7 +50,7 @@ export const techSkills = [
     description: 'Developed back-end services, data analysis scripts, and automation systems at SIDIA and academic research.'
   },
   {
-    title: 'Java / Spring / Android / AOSP / Kotlin',
+    title: 'Java / Android / AOSP / Kotlin',
     experience: '5 years',
     description: 'Worked on embedded Android systems at SIDIA, developing features and APIs for Samsung devices.'
   },

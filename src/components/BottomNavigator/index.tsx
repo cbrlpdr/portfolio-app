@@ -5,6 +5,7 @@ import { styles } from './styles';
 import { MaterialIcons } from '@expo/vector-icons'
 import { HomeScreen } from '../../screens/Home';
 import { TechSkillsScreen } from '../../screens/TechSkills';
+import { SoftSkillsScreen } from '../../screens/SoftSkills';
 
 const {Navigator, Screen} = createBottomTabNavigator();
 
@@ -29,6 +30,16 @@ export function BottomNavigator() {
                 tabBarIcon: () => <MaterialIcons size={30} name='code'/>,
                 headerShown: true,
                 title: 'Technical Skills',
+            }}
+            />
+
+            <Screen
+            name='softskills'
+            component={SoftSkillsScreen}
+            options={{
+                tabBarIcon: () => <MaterialIcons size={30} name='psychology'/>,
+                headerShown: true,
+                title: 'Soft Skills',
             }}
             />
     </Navigator>

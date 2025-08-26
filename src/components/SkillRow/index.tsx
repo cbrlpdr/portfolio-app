@@ -5,8 +5,9 @@ import { styles } from './styles';
 
 interface SkillRowProps{
   title: String,
-  experience: String,
   description: String,
+  experience?: String,
+  profience?: String,
 }
 
 export function SkillRow({title, experience, description}: SkillRowProps) {

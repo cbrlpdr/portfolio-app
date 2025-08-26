@@ -3,7 +3,7 @@ import { View } from 'react-native';
 
 import { styles } from './styles';
 
-export function Skills() {
+export function TechSkillsScreen() {
   return (
     <View style={styles.container}>
 
